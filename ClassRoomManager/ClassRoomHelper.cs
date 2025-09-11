@@ -26,8 +26,12 @@ namespace ClassRoomManager
                 Tools = new List<Tool>()
             };
 
+            
+
             students.Add(studentToAdd);
-            Console.WriteLine($"Student {name} was added to the list");
+            Console.WriteLine($"Student {name} was added to the list, press any key to continue");
+            Console.ReadKey();
+
             
         }
 
@@ -127,6 +131,49 @@ namespace ClassRoomManager
 
             Console.WriteLine("Press any key to continue");
             Console.ReadKey();
+
+        }
+
+        //Case 5
+        public static void ShowStudentDetails(List<Student> students)
+        {
+            if (students.Count == 0)
+            {
+                Console.WriteLine("No students no in list, press any key to continue");
+                Console.ReadKey();
+                return;
+            }
+
+            for (int i = 0; i < students.Count; i++)
+            {
+                Console.WriteLine($"[{i + 1}]. {students[i].Name}");
+            }
+
+            Console.Write("Choose student: ");
+            int pick = int.Parse(Console.ReadLine());
+
+            Student s = students[pick - 1];
+
+            Console.WriteLine("=== Student Details ===");
+            Console.WriteLine($"Name: {s.Name}");
+            Console.WriteLine($"Programing level: {s.ProgramingLevel}/100");
+            Console.WriteLine("Tools: ");
+
+            if(s.Tools.Count == 0)
+            {
+                Console.WriteLine("No tools yet");
+            } else
+            {
+                foreach(Tool t in s.Tools)
+                {
+                    Console.WriteLine($"- {t.Name} (Difficulty: {t.Difficulty}) - {t.Description}");
+                }
+            }
+
+            Console.WriteLine("====================");
+            Console.WriteLine("Press any key to continue");
+            Console.ReadKey();
+
 
         }
 

@@ -15,8 +15,27 @@
                 new Tool { Name = "Javascript", Description = "Poop", Difficulty = 5}
             };
 
-            //List of students, empty for now
-            List<Student> students = new List<Student>();
+            //List of students, was empty, now contains mockdata
+            List<Student> students = new List<Student>
+            {
+                new Student { Name = "Alina", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>() },
+                new Student { Name = "Artin", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>() },
+                new Student { Name = "Sebastian", IsPresent = false, ProgramingLevel = 0, Tools= new List<Tool>() },
+                new Student { Name = "Avdja", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>() },
+                new Student { Name = "Linda", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>() }
+            };
+
+            List<Student> dotnetCloud25 = new List<Student>
+            {
+                new Student {Name = "Josef", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>()},
+                new Student {Name = "Million", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>()}
+            };
+
+            List<Student> java25 = new List<Student>
+            {
+                new Student {Name = "Kalle kanyl", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>()},
+                new Student {Name = "Ahmed påkörd", IsPresent = false, ProgramingLevel = 0, Tools = new List<Tool>()},
+            };
 
             bool running = true;
             while (running)
@@ -49,7 +68,7 @@
                         ClassRoomHelper.PrintRoster(students);
                         break;
                     case 5:
-                        Console.WriteLine("SHow individual student");
+                        ClassRoomHelper.ShowStudentDetails(java25);
                         break;
                     case 6:
                         ClassRoomHelper.ResetAttendance(students);
