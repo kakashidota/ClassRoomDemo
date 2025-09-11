@@ -27,6 +27,8 @@ namespace ClassRoomManager
             {
                 Tools.Add(tool);
                 //varför inte
+                //hej
+
             }
 
         }
