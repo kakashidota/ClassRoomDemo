@@ -42,7 +42,7 @@
             {
                 Console.Clear();
 
-                Console.WriteLine("=== KLASSRUMSIMULATORN ===");
+                Console.WriteLine("=== KLASSRUMSIMULATORN potaits===");
                 Console.WriteLine("[1] Add student");
                 Console.WriteLine("[2] Take attendence");
                 Console.WriteLine("[3] Run lecture (Choose tool)");

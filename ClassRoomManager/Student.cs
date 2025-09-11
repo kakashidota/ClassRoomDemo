@@ -26,6 +26,7 @@ namespace ClassRoomManager
             if (!alreadyHas)
             {
                 Tools.Add(tool);
+                //varför inte
             }
 
         }
